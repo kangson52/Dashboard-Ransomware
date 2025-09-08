@@ -1,0 +1,96 @@
+/* Step 1: Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+*/* Step 2: Body Styling */
+body {
+    background-color: #0f0f0f;
+    color: #33ff33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Step 3: Container styling for the login form */
+.hacker-login {
+    background-color: #121212;
+    border: 1px solid #0f0;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #33ff33;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    opacity: 0.95;
+}
+
+/* Step 4: Header Styling */
+.hacker-login h2 {
+    text-align: center;
+    color: #33ff33;
+}
+/* Step 5: Form Styling */
+.hacker-login form {
+    display: flex;
+    flex-direction: column;
+}
+/* Step 6: Input container styling */
+.hacker-input {
+    margin: 15px 0;
+}
+
+.hacker-input label {
+    color: #33ff33;
+    font-size: 18px;
+}
+
+.hacker-input input[type="text"],
+.hacker-input input[type="password"] {
+    padding: 10px;
+    background-color: #000;
+    color: #33ff33;
+    border: 1px solid #33ff33;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+/* Step 7: Button Styling */
+.hacker-login button {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.hacker-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #33ff33;
+    color: #000;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.hacker-button input[type="submit"]:hover {
+    background-color: #28a745;
+}
+
+/* Step 8: Error message styling */
+
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Step 9: Responsive adjustments */
+@media (max-width: 768px) {
+    .hacker-login {
+        max-width: 90%;
+    }
+}
